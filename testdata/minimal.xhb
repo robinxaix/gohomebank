@@ -1,0 +1,21 @@
+<homebank v="1.3" d="050100">
+<properties title="Minimal Test Book" curr="1"/>
+<cur key="1" flags="0" iso="EUR" name="Euro" symb="EUR" syprf="0" dchar="," gchar=" " frac="2" rate="0" mdate="0"/>
+<cur key="2" flags="0" iso="USD" name="US Dollar" symb="$" syprf="1" dchar="." gchar="," frac="2" rate="1.08" mdate="0"/>
+<cur key="3" flags="0" iso="JPY" name="Yen" symb="JPY" syprf="1" dchar="." gchar="," frac="0" rate="158.141717" mdate="0"/>
+<grp key="1" name="Everyday"/>
+<account key="1" flags="0" pos="1" type="1" curr="1" name="Checking" number="CHK-1" bankname="Test Bank" initial="100.50"/>
+<account key="2" flags="0" pos="2" type="1" curr="2" name="Savings" initial="250"/>
+<account key="3" flags="0" pos="3" type="1" curr="3" name="Japan Cash" initial="500"/>
+<pay key="1" flags="0" name="Local Store" category="1" paymode="6"/>
+<cat key="1" parent="0" flags="0" name="Food" b0="-250.00"/>
+<cat key="2" parent="1" flags="0" name="Groceries" b0="-120.00" b1="-100.00"/>
+<tag key="1" name="errands"/>
+<asg key="1" flags="6" pos="1" field="1" name="grocery" notes="auto category" payee="1" category="2" paymode="6" amount="-42.25" tags="errands"/>
+<fav key="1" amount="-42.25" account="1" paymode="6" flags="1540" payee="1" category="2" wording="Groceries template" tags="errands" nextdate="738600" every="1" unit="2" limit="1" scat="1||2" samt="-20.00||-22.25" smem="Produce||Pantry"/>
+<ope date="738522" amount="-42.25" account="1" paymode="6" st="2" payee="1" category="2" wording="Groceries" tags="errands" scat="1||2" samt="-20.00||-22.25" smem="Produce||Pantry"/>
+<ope date="738523" amount="100" account="2" st="1" wording="Deposit"/>
+<ope date="738524" amount="1250" account="3" st="1" wording="Yen deposit"/>
+<ope date="738525" amount="-10.50" damt="1500" account="1" dst_account="3" flags="8" wording="EUR to JPY transfer"/>
+<flt key="1" dat="1|0|0|0" acc="1|1" pay="0" cat="1|2" tag="1|1" txt="0" amt="0" mod="0" sta="0" typ="0" name="Groceries filter"/>
+</homebank>

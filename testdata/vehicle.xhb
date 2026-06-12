@@ -1,0 +1,10 @@
+<homebank v="1.3" d="050100">
+<properties title="Vehicle Test Book" curr="1" car_category="3"/>
+<cur key="1" flags="0" iso="EUR" name="Euro" symb="EUR" syprf="0" dchar="," gchar=" " frac="2" rate="0" mdate="0"/>
+<account key="1" flags="0" pos="1" type="1" curr="1" name="Checking" initial="0"/>
+<pay key="1" flags="0" name="Fuel Station" category="4" paymode="1"/>
+<cat key="3" parent="0" flags="0" name="Vehicle"/>
+<cat key="4" parent="3" flags="0" name="Fuel"/>
+<ope date="738534" amount="-85.44" account="1" paymode="1" st="1" payee="1" category="4" wording="Refuel (d=5000 v=62.41)" tags="energy"/>
+<ope date="738535" amount="-41.07" account="1" paymode="1" st="1" payee="1" category="4" wording="Refuel (d=5453 v~30.00)" tags="energy"/>
+</homebank>

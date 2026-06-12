@@ -1,0 +1,21 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "GoHomeBank",
+  "outputfilename": "gohomebank",
+  "frontend:dir": "./frontend",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "wailsjsdir": "./frontend/src/generated/wailsjs",
+  "author": {
+    "name": "GoHomeBank Team",
+    "email": "team@gohomebank.dev"
+  },
+  "window": {
+    "transparent": true,
+    "isOpaque": false,
+    "transparentType": "legacy",
+    "frame": false
+  }
+}

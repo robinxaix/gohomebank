@@ -1,0 +1,67 @@
+!Account
+NChecking
+TBank
+
+!Type:Bank
+D06/01/26
+T-89.00
+PPhone Company
+MMonthly phone bill
+LCellular
+^
+
+D06/03/26
+T-250.00
+PGym Membership
+MMonthly fee
+LHealth
+^
+
+D06/06/26
+T1500.00
+PFreelance Client
+MProject payment
+LIncome
+^
+
+D06/08/26
+T-42.50
+PCoffee Shop
+MWeekly coffee
+LFood
+^
+
+D06/10/26
+T-180.00
+PSupermarket
+MGrocery run
+LFood
+^
+
+D06/14/26
+T-95.00
+PBook Store
+MBooks and magazines
+LShopping
+^
+
+D06/17/26
+T3000.00
+PMain Job
+MPayday!
+LIncome
+^
+
+D06/22/26
+T-450.00
+PRent
+MMonthly rent
+LHousing
+^
+
+D06/28/26
+T-35.00
+PGas Station
+MRefill
+LTransport
+^

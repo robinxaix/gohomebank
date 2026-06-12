@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<homebank created="2026-06-09" version="1.4">
+  <properties>
+    <title>My Finances</title>
+    <basecurr>1</basecurr>
+    <vehiclecat>0</vehiclecat>
+  </properties>
+  <currencies>
+    <currency key="1" iso="USD" name="US Dollar" symbol="$" symp="1" frac="2" rate="1"/>
+    <currency key="2" iso="EUR" name="Euro" symbol="€" symp="0" frac="2" rate="0.85"/>
+  </currencies>
+  <groups>
+    <group key="1" name="Personal"/>
+    <group key="2" name="Business"/>
+  </groups>
+  <accounts>
+    <account key="1" type="1" curr="1" group="1" name="Checking Account" number="123456789" initial="1000.00" minimum="100.00"/>
+    <account key="2" type="1" curr="1" group="1" name="Savings Account" number="987654321" initial="5000.00"/>
+    <account key="3" type="4" curr="1" group="1" name="Credit Card" number="****-1234" initial="0.00"/>
+  </accounts>
+  <payees>
+    <payee key="1" name="Supermarket XYZ" cat="1" paymode="2"/>
+    <payee key="2" name="Gas Station ABC" cat="3" paymode="2"/>
+    <payee key="3" name="Company Payroll" cat="10" paymode="7"/>
+    <payee key="4" name="Internet Service" cat="5" paymode="6"/>
+    <payee key="5" name="Landlord" cat="6" paymode="6"/>
+  </payees>
+  <categories>
+    <category key="1" name="Food"/>
+    <category key="2" name="Shopping"/>
+    <category key="3" name="Transport"/>
+    <category key="4" name="Health"/>
+    <category key="5" name="Utilities"/>
+    <category key="6" name="Housing"/>
+    <category key="7" name="Entertainment"/>
+    <category key="8" name="Education"/>
+    <category key="9" name="Miscellaneous"/>
+    <category key="10" name="Income" flags="1"/>
+  </categories>
+  <tags>
+    <tag key="1" name="Monthly"/>
+    <tag key="2" name="Weekly"/>
+    <tag key="3" name="One-time"/>
+    <tag key="4" name="Important"/>
+  </tags>
+  <favorites>
+    <favorite key="1" account="1" paymode="6" payee="5" category="6" amount="-1500.00" memo="Monthly Rent" flags="4" recurrence="2" every="1" unit="3" nextdate="20260601" limit="0"/>
+    <favorite key="2" account="1" paymode="6" payee="4" category="5" amount="-89.99" memo="Internet Bill" flags="4" recurrence="2" every="1" unit="3" nextdate="20260615" limit="0"/>
+    <favorite key="3" account="1" paymode="7" payee="3" category="10" amount="2500.00" memo="Salary" flags="5" recurrence="2" every="1" unit="3" nextdate="20260701" limit="0"/>
+    <favorite key="4" account="1" paymode="2" category="1" amount="-150.00" memo="Weekly Groceries" flags="4" recurrence="2" every="1" unit="2" nextdate="20260612" limit="0"/>
+    <favorite key="5" account="1" paymode="2" category="3" amount="-45.00" memo="Weekly Gas" flags="4" recurrence="2" every="1" unit="2" nextdate="20260614" limit="0"/>
+    <favorite key="6" account="3" paymode="1" category="9" amount="-100.00" memo="Credit Card Payment" flags="0"/>
+  </favorites>
+  <transactions>
+    <transaction date="20260501" account="1" paymode="6" payee="5" category="6" amount="-1500.00" memo="May Rent"/>
+    <transaction date="20260505" account="1" paymode="2" payee="1" category="1" amount="-145.50" memo="Groceries"/>
+    <transaction date="20260510" account="1" paymode="7" payee="3" category="10" amount="2500.00" memo="May Salary"/>
+    <transaction date="20260515" account="1" paymode="6" payee="4" category="5" amount="-89.99" memo="Internet"/>
+    <transaction date="20260520" account="1" paymode="2" payee="2" category="3" amount="-42.00" memo="Gas"/>
+    <transaction date="20260525" account="1" paymode="2" category="7" amount="-65.00" memo="Movies"/>
+    <transaction date="20260601" account="1" paymode="6" payee="5" category="6" amount="-1500.00" memo="June Rent" status="1"/>
+    <transaction date="20260603" account="1" paymode="2" payee="1" category="1" amount="-155.75" memo="Groceries"/>
+    <transaction date="20260608" account="1" paymode="2" payee="2" category="3" amount="-48.50" memo="Gas"/>
+    <transaction date="20260610" account="1" paymode="7" payee="3" category="10" amount="2500.00" memo="June Salary" status="1"/>
+  </transactions>
+</homebank>
